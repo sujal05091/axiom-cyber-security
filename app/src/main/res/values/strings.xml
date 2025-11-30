@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">axiom</string>
+    <string name="accessibility_service_description">Axiom monitors which apps are being opened to protect your sensitive applications. When an unauthorized user tries to access protected apps, lockdown mode is triggered. This service does not collect or share any personal data.</string>
+</resources>
